@@ -2,6 +2,7 @@
 
 Dự án xây dựng một trò chơi di động (mobile game) hoàn chỉnh chạy trên nền tảng **Android**, từ khâu lên ý tưởng, thiết kế, lập trình, kiểm thử cho đến đóng gói sản phẩm (APK).
 ##  Giới thiệu
+hehe
 
 Trong bối cảnh thị trường ứng dụng di động ngày càng phát triển, game di động là một trong những lĩnh vực thu hút đông đảo người dùng và có tốc độ tăng trưởng nhanh. Dự án là cơ hội để nhóm sinh viên vận dụng kiến thức đã học về lập trình, thiết kế giao diện, làm việc nhóm và quản lý dự án vào một sản phẩm thực tế.
 

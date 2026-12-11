@@ -9,7 +9,6 @@ Trong bối cảnh thị trường ứng dụng di động ngày càng phát tri
 Nhóm áp dụng quy trình làm việc tương tự các dự án phần mềm thực tế: **lập kế hoạch → phân công → phát triển → kiểm thử → nghiệm thu**.
 
 ##  Mục tiêu
-
 **Mục tiêu chung:** Xây dựng thành công một trò chơi di động hoàn chỉnh, có thể cài đặt và chơi được trên thiết bị Android, đảm bảo tính giải trí, giao diện thân thiện và hoạt động ổn định.
 
 **Mục tiêu cụ thể:**

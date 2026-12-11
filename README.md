@@ -6,7 +6,6 @@ Dự án xây dựng một trò chơi di động (mobile game) hoàn chỉnh ch�
 Trong bối cảnh thị trường ứng dụng di động ngày càng phát triển, game di động là một trong những lĩnh vực thu hút đông đảo người dùng và có tốc độ tăng trưởng nhanh. Dự án là cơ hội để nhóm sinh viên vận dụng kiến thức đã học về lập trình, thiết kế giao diện, làm việc nhóm và quản lý dự án vào một sản phẩm thực tế.
 
 Nhóm áp dụng quy trình làm việc tương tự các dự án phần mềm thực tế: **lập kế hoạch → phân công → phát triển → kiểm thử → nghiệm thu**.
-
 ##  Mục tiêu
 
 **Mục tiêu chung:** Xây dựng thành công một trò chơi di động hoàn chỉnh, có thể cài đặt và chơi được trên thiết bị Android, đảm bảo tính giải trí, giao diện thân thiện và hoạt động ổn định.

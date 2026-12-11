@@ -1,0 +1,92 @@
+{
+  "note": "Moi o (cell) co kich thuoc co dinh; anchor = diem chan (giua-day) cua con vat. Moi hang 4 frame. Goi y toc do: walk 8 fps, idle/eat 4-5 fps.",
+  "rows": [
+    "walk_down",
+    "walk_up",
+    "walk_right",
+    "walk_left",
+    "idle_right",
+    "idle_left",
+    "eat_right",
+    "eat_left"
+  ],
+  "frames_per_row": 4,
+  "animals": {
+    "pig": {
+      "sheet": "dong_vat/pig_heo/pig_sheet.png",
+      "cell_w": 36,
+      "cell_h": 28,
+      "anchor": [
+        18,
+        26
+      ],
+      "rows": {
+        "walk_down": 0,
+        "walk_up": 1,
+        "walk_right": 2,
+        "walk_left": 3,
+        "idle_right": 4,
+        "idle_left": 5,
+        "eat_right": 6,
+        "eat_left": 7
+      }
+    },
+    "cow": {
+      "sheet": "dong_vat/cow_bo/cow_sheet.png",
+      "cell_w": 52,
+      "cell_h": 46,
+      "anchor": [
+        26,
+        44
+      ],
+      "rows": {
+        "walk_down": 0,
+        "walk_up": 1,
+        "walk_right": 2,
+        "walk_left": 3,
+        "idle_right": 4,
+        "idle_left": 5,
+        "eat_right": 6,
+        "eat_left": 7
+      }
+    },
+    "goat": {
+      "sheet": "dong_vat/goat_de/goat_sheet.png",
+      "cell_w": 44,
+      "cell_h": 40,
+      "anchor": [
+        22,
+        38
+      ],
+      "rows": {
+        "walk_down": 0,
+        "walk_up": 1,
+        "walk_right": 2,
+        "walk_left": 3,
+        "idle_right": 4,
+        "idle_left": 5,
+        "eat_right": 6,
+        "eat_left": 7
+      }
+    },
+    "chicken": {
+      "sheet": "dong_vat/chicken_ga/chicken_sheet.png",
+      "cell_w": 20,
+      "cell_h": 16,
+      "anchor": [
+        10,
+        14
+      ],
+      "rows": {
+        "walk_down": 0,
+        "walk_up": 1,
+        "walk_right": 2,
+        "walk_left": 3,
+        "idle_right": 4,
+        "idle_left": 5,
+        "eat_right": 6,
+        "eat_left": 7
+      }
+    }
+  }
+}

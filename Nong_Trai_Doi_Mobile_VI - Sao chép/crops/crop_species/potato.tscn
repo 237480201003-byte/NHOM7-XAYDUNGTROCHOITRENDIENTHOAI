@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3 uid="uid://cvfp4pq6xf55t"]
+
+[ext_resource type="Script" path="res://crops/crop.gd" id="1_c011x"]
+[ext_resource type="Texture2D" uid="uid://b0ogwee60f5ce" path="res://crops/assets/crops_stages/potato.png" id="2_545eq"]
+[ext_resource type="Texture2D" uid="uid://but13vanm4aoq" path="res://crops/assets/vegetables/potato.png" id="3_f2osw"]
+[ext_resource type="Texture2D" path="res://farm_pixel/crops/potato_wind.png" id="4_wind"]
+
+[node name="Potato" type="Node2D"]
+script = ExtResource("1_c011x")
+NUMBER_OF_STAGES = 6
+crop_texture = ExtResource("2_545eq")
+wind_texture = ExtResource("4_wind")
+vegetable_texture = ExtResource("3_f2osw")
+species = "Potato"
+family = 7
+max_growth = 1650
+baseline_temperature = 6

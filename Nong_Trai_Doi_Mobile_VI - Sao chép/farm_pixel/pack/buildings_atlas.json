@@ -1,0 +1,125 @@
+{
+  "note": "Ve theo thu tu: *_back -> con vat -> *_front_doorN. Con vat di vao cua thi ve SAU back nhung TRUOC front (front co lo cua trong suot nen con vat nhu di vao ben trong). door0 = cua dong, door3 = cua mo het. Neu y chan con vat >= base_y thi ve len tren front.",
+  "buildings": {
+    "chuong_bo": {
+      "size": [
+        184,
+        156
+      ],
+      "base_y": 146,
+      "door_center_x": 92,
+      "door_rect": {
+        "x0": 62,
+        "x1": 122,
+        "y0": 98,
+        "y1": 146
+      },
+      "enter_point": [
+        92,
+        160
+      ],
+      "inside_point": [
+        92,
+        124
+      ],
+      "back": "chuong_bo/chuong_bo_back.png",
+      "fronts": [
+        "chuong_bo/chuong_bo_front_door0.png",
+        "chuong_bo/chuong_bo_front_door1.png",
+        "chuong_bo/chuong_bo_front_door2.png",
+        "chuong_bo/chuong_bo_front_door3.png"
+      ],
+      "door_frames": 4
+    },
+    "chuong_heo": {
+      "size": [
+        160,
+        116
+      ],
+      "base_y": 100,
+      "door_center_x": 80,
+      "door_rect": {
+        "x0": 64,
+        "x1": 96,
+        "y0": 62,
+        "y1": 100
+      },
+      "enter_point": [
+        80,
+        114
+      ],
+      "inside_point": [
+        80,
+        78
+      ],
+      "back": "chuong_heo/chuong_heo_back.png",
+      "fronts": [
+        "chuong_heo/chuong_heo_front_door0.png",
+        "chuong_heo/chuong_heo_front_door1.png",
+        "chuong_heo/chuong_heo_front_door2.png",
+        "chuong_heo/chuong_heo_front_door3.png"
+      ],
+      "door_frames": 4
+    },
+    "chuong_ga": {
+      "size": [
+        108,
+        90
+      ],
+      "base_y": 76,
+      "door_center_x": 44,
+      "door_rect": {
+        "x0": 35,
+        "x1": 53,
+        "y0": 50,
+        "y1": 76
+      },
+      "enter_point": [
+        44,
+        90
+      ],
+      "inside_point": [
+        44,
+        54
+      ],
+      "back": "chuong_ga/chuong_ga_back.png",
+      "fronts": [
+        "chuong_ga/chuong_ga_front_door0.png",
+        "chuong_ga/chuong_ga_front_door1.png",
+        "chuong_ga/chuong_ga_front_door2.png",
+        "chuong_ga/chuong_ga_front_door3.png"
+      ],
+      "door_frames": 4
+    },
+    "chuong_de": {
+      "size": [
+        240,
+        148
+      ],
+      "base_y": 116,
+      "door_center_x": 120,
+      "door_rect": {
+        "x0": 88,
+        "x1": 152,
+        "y0": 68,
+        "y1": 116
+      },
+      "enter_point": [
+        120,
+        130
+      ],
+      "inside_point": [
+        120,
+        94
+      ],
+      "back": "chuong_de/chuong_de_back.png",
+      "fronts": [
+        "chuong_de/chuong_de_front_door0.png",
+        "chuong_de/chuong_de_front_door1.png",
+        "chuong_de/chuong_de_front_door2.png",
+        "chuong_de/chuong_de_front_door3.png"
+      ],
+      "door_frames": 4
+    }
+  }
+}

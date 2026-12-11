@@ -1,0 +1,41 @@
+{
+  "mcpServers": {
+    "AgentsRoom-Browser": {
+      "url": "http://127.0.0.1:60065/mcp/browser?AR_BROWSER_PROJECT_ID=proj-1795023001513-3mlmdv",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      }
+    },
+    "AgentsRoom-Chrome": {
+      "url": "http://127.0.0.1:60065/mcp/chrome?AR_BROWSER_PROJECT_ID=proj-1795023001513-3mlmdv",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      }
+    },
+    "AgentsRoom-MCP": {
+      "url": "http://127.0.0.1:60065/mcp/app?AR_PROJECT_ID=proj-1795023001513-3mlmdv&AR_PROJECT_PATH=Q%3A%5CNong_Trai_Doi_Mobile_VI+-+Sao+ch%C3%A9p",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      },
+      "timeout": 3600000
+    },
+    "AgentsRoom-Test-Runner": {
+      "url": "http://127.0.0.1:60065/mcp/test-runner?AR_BROWSER_PROJECT_ID=proj-1795023001513-3mlmdv&AR_PROJECT_PATH=Q%3A%5CNong_Trai_Doi_Mobile_VI+-+Sao+ch%C3%A9p",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      },
+      "timeout": 3600000
+    },
+    "AgentsRoom-QA-Tester": {
+      "url": "http://127.0.0.1:60065/mcp/qa-tester?AR_BROWSER_PROJECT_ID=proj-1795023001513-3mlmdv",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      }
+    }
+  }
+}
